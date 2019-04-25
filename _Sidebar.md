@@ -6,4 +6,4 @@
 **Installing and configuring**
 
 * [Basic install and configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Installing-and-configuring)
-* [Advanced configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Installing-and-configuring)
+* [Advanced configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Advanced-configuration)
