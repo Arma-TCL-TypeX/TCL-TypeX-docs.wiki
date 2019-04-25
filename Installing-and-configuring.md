@@ -12,7 +12,7 @@ Start ARMA 3 with: -filePatching -mod=@TCL
 
 **Multiplayer**
 
-Tactical Combat Link can be installed on the local hosted / dedicated server only. In this case clients which join the host / dedicated server and do not have Tactical Combat Link installed won't be able touse the Explosion F.X. and Sound F.X. features.
+Tactical Combat Link can be installed on the local hosted / dedicated server only. In this case clients which join the host / dedicated server and do not have Tactical Combat Link installed won't be able to use the Explosion F.X. and Sound F.X. features.
 
 ## Basic configuration
 To be done
