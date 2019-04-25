@@ -12,19 +12,19 @@ In the A.I. group(s) composition init line write `​this setVariable ["TCL_Hold
 
 Note:​ This way also can be used to initialize spawning A.I. unit(s) and A.I. group(s) with any group types.
 
-## A.I. Unit Init Line:
+## A.I. Unit Init Line
 Choose any A.I. unit of a A.I. group and write `​group this setVariable ["TCL_Hold", True];` (for example) in the init line of the A.I. unit to initialize the A.I. group of the A.I. unit as Hold A.I. Group.
 
 Note:​ This way also can be used to initialize spawning A.I. unit(s) and A.I. group(s) with any group types.
 
-## Trigger Text Line:
+## Trigger Text Line
 * Create a trigger in Eden Editor.
 * In the *text line* of the created trigger write `TCL_Hold​` (for example).
 * Synchronize any A.I. unit of a A.I. group with the trigger to initialize the A.I. group of the synchronized A.I. unit as Hold A.I. Group.
 
 Note: You can create as much triggers as you like or synchronize multiple A.I. unit(s) of different A.I. group(s) with the same trigger.
 
-## Trigger Area Size:
+## Trigger Area Size
 * Create a trigger in Eden Editor.
 * In the *text line* of the created trigger write `TCL_Hold​` (for example).
 * Set the trigger area size to what area you like to cover.
