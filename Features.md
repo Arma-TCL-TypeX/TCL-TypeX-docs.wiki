@@ -36,7 +36,7 @@
 * A.I. Area Observation
 * A.I. Garrison Buildings
 
-# A.I. Special Behaviour:
+# A.I. Special Behaviour
 
 * A.I. group(s) which use combat mode "RED" will behave more offensive and always try to push their enemy(s) as much as possible.
 * A.I. group(s) which use combat mode "YELLOW" will behave more defensive push their enemy(s) less and stay in cover much longer.
