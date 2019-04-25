@@ -2,7 +2,7 @@
 
 ## What is it ?
 
-*Tactical Combat Link is an [Arma 3](http://www.arma3.com) AddOn written and maintained by* snkman, *one of the veteran coders of the community. T.C.L. TypeX* can be used as an AddOn or as a script.
+Tactical Combat Link is an [Arma 3](http://www.arma3.com) AddOn written and maintained by* snkman, one of the veteran coders of the community. T.C.L. TypeX can be used as an AddOn or as a script.
 
 ## What while I find here ?
 
