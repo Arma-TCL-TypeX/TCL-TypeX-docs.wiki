@@ -1,6 +1,6 @@
 # What is T.C.L. TypeX ?
 
-Tactical Combat Link is an [Arma 3](http://www.arma3.com) AddOn written and maintained by snkman. T.C.L. TypeX can be used as an AddOn or as a script. T.C.L is fully compatible with dynamic spawning and multiplayer mode on dedicated servers ([more on features](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Features)).
+Tactical Combat Link TypeX is an [Arma 3](http://www.arma3.com) add-on written and maintained by snkman. It can be used as an AddOn or as a script. It is fully compatible with dynamic spawning and multiplayer mode on dedicated servers ([more on features](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Features)).
 
 # What while I find here ?
 
