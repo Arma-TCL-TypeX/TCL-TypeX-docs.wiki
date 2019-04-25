@@ -12,7 +12,7 @@ In Eden :
 
 That's it !
 
-To use advanced initializion, see [Initializing group behavior](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Initializing-group-behavior)
+To use advanced initializion, see [T.C.L. group types](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/TCL-group-types)
 
 # How to exclude a group from TCL control ?
 
