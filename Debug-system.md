@@ -1,14 +1,10 @@
-# TCL_TypeX debug system
+# Configuration
 
-## Configuration
-
-### How to configure the debug system
-
-* AddOn version
+## AddOn version
 
 Change the options in `userconfig\TCL\TCL_Debug.sqf`
 
-* Script version
+## Script version
 
 Add an array in the `init.sqf` file, for example :
 
@@ -22,7 +18,7 @@ Don't forget to insert in your `init.sqf` the following line after the last TCL 
 TCL_Initialize = True;
 ```
 
-### Settings
+# Settings
 
 * Array index 0 - T.C.L. System Debug
 
@@ -66,11 +62,11 @@ This debug includes in - game A.I. Take Cover marker(s) and Bullet Whiz By indic
 
 Default: `False`
 
-## Using the debug system
+# Using the debug system
 
-### Visual indicators
+# Visual indicators
 
-#### Map View
+## Map View
 
 * Green flashing areas
 
@@ -86,6 +82,10 @@ Hostile spotted at the center of the flashing red ellipse
 
 * Units and groups markers
 
-#### World view
+TODO
 
-### Hints and other informations
+### World view
+
+## Hints and other informations
+
+TODO
