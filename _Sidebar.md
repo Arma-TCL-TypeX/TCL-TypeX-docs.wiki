@@ -7,3 +7,5 @@
 
 * [Basic install and configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Basic-install-and-configuration)
 * [Advanced configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Advanced-configuration)
+
+### Using in mission
