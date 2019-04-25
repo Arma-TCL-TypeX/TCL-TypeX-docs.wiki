@@ -64,9 +64,9 @@ Default: `False`
 
 # Using the debug system
 
-# Visual indicators
+## Visual indicators
 
-## Map View
+### Map View
 
 * Green flashing areas
 
@@ -86,6 +86,6 @@ TODO
 
 ### World view
 
-## Hints and other informations
+* Hints and other informations
 
 TODO
