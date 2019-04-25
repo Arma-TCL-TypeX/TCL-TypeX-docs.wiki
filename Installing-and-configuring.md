@@ -31,7 +31,7 @@ call compile preprocessFileLineNumbers (TCL_Path+"TCL_Preprocess.sqf");
 ```
 
 ## Basic configuration
-You can change settings of Tactical Combat Link directly from your mission init.sqf. In this case, make sure to set `​TCL_Initialize = True;` after your changes.
+Default parameters are configured to offer a well balanced experience for players. To tune TCL, you'll have to add some lines in your mission `init.sqf`. In this case, be sure to set `​TCL_Initialize = True;` after your changes.
 
 For example, in your `init.sqf` :
 
