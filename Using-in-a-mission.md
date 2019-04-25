@@ -1,6 +1,6 @@
 # Very basic usage
 
-For the most straitghtforward way to use TCL, see FAQ. All A.I. groups will have the default behavior : combat behavior.
+For the most straitghtforward way to use TCL, see [FAQ](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/FAQ#how-do-i-use-tcl-typex-). All A.I. groups will have the default behavior : combat behavior.
 
 # Initializing groups behavior
 
