@@ -11,6 +11,7 @@ Start ARMA 3 with: -filePatching -mod=@TCL
 *Note*:​ If you don't use -filePatching you will not be able to use the settings provided in the `UserConfig > TCL folder`.
 
 **Multiplayer**
+
 Tactical Combat Link can be installed on the local hosted / dedicated server only. In this case clients which join the host / dedicated server and do not have Tactical Combat Link installed won't be able touse the Explosion F.X. and Sound F.X. features.
 
 ## Basic configuration
