@@ -6,7 +6,9 @@ Tactical Combat Link TypeX fully supports dynamic spawning and multiplayer mode 
 
 # What will I find here ?
 
-At the moment, this Github repository is destined for *user documentation*. You will find informations about TCL features, configuration, and so on. For *discussion and script downloading*, please go to [the original thread](https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/) on bohemia forums. Before posting question on the forum, please read the [FAQ](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/FAQ).
+At the moment, this Github repository is destined for *user documentation*. You will find informations about TCL features, configuration, and so on. For *discussion and script downloading*, please go to [the original thread](https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/) on bohemia forums.
+
+**Before posting any question on the forum, please read the [FAQ](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/FAQ).**
 
 # Description
 
