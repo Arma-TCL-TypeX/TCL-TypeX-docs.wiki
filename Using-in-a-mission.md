@@ -1,6 +1,36 @@
-# Very basic using
+# Very basic usage
 
-See [FAQ](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/FAQ#how-do-i-use-tcl-typex-) for the most straightforward usage
+See [FAQ](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/FAQ#how-do-i-use-tcl-typex-) for the most straightforward usage.
+
+# Initializing per group behavior
+
+There are 4 ways to initialize a special behavior for an A.I. group
+
+## A.I. Group Composition Init Line
+
+In the A.I. group(s) composition init line write `​this setVariable ["TCL_Hold", True];​` (for example) to initialize the A.I. group as Hold A.I. Group.
+
+Note:​ This way also can be used to initialize spawning A.I. unit(s) and A.I. group(s) with any group types.
+
+## A.I. Unit Init Line:
+Choose any A.I. unit of a A.I. group and write `​group this setVariable ["TCL_Hold", True];` (for example) in the init line of the A.I. unit to initialize the A.I. group of the A.I. unit as Hold A.I. Group.
+
+Note:​ This way also can be used to initialize spawning A.I. unit(s) and A.I. group(s) with any group types.
+
+## Trigger Text Line:
+* Create a trigger in Eden Editor.
+* In the *text line* of the created trigger write `TCL_Hold​` (for example).
+* Synchronize any A.I. unit of a A.I. group with the trigger to initialize the A.I. group of the synchronized A.I. unit as Hold A.I. Group.
+
+Note: You can create as much triggers as you like or synchronize multiple A.I. unit(s) of different A.I. group(s) with the same trigger.
+
+## Trigger Area Size:
+* Create a trigger in Eden Editor.
+* In the *text line* of the created trigger write `TCL_Hold​` (for example).
+* Set the trigger area size to what area you like to cover.
+* Place the trigger over the given A.I. group(s) to initialize A.I. group(s) within the trigger area as Hold A.I.Group(s).
+
+
 
 # T.C.L TypeX A.I. group types
 
@@ -8,16 +38,13 @@ Tactical Combat Link allows you to set up specific A.I. Group Types which make A
 
 ## Combat A.I. Groups
 
-### Usage and behavior
 Combat A.I. Groups are the default Tactical Combat Link A.I. group(s) which will be used by default and which use the full range of Tactical Combat Link features. They can request reinforcement(s) and can be requested as reinforcement. Also Combat A.I. Groups may leave their position after detecting gunfire or explosions.
 
-### How to set up ?
+As it is the default A.I. default behavior, you have nothing to do to initialize the A.I. group.
 
 ## Hold A.I. Groups:​ ( TCL_Hold )
 
-### Usage and behavior
-
-Hold A.I. Groups are used to protect or secure a specific area or object. They can NOT be requested as reinforcement but can request other NONE Hold A.I. Groups asreinforcement(s).
+Hold A.I. Groups are used to protect or secure a specific area or object. They can NOT be requested as reinforcement but can request other NONE Hold A.I. Groups as reinforcement(s).
 
 Also Hold A.I. Groups will NOT leave their position even after detecting gunfire or explosions.
 
@@ -25,5 +52,16 @@ Hold A.I. Groups are NOT allowed to leave their position.
 
 By default Hold A.I. Groups movement range will be limited to 50 x 50 meters.
 
-### How to set up ?
-You can modify ( increase / decrease ) the default Hold A.I. Groups movement range by creating a trigger and write `TCL_Hold​` into the **trigger text field** and set the trigger area ( range ) to whatever you like. Place the A.I. group(s) which should be initialized as Hold A.I. Groups within the trigger area. Hold A.I. Groups are only allowed to interact with objects which are within the Hold A.I. group movement range.
+## Defend A.I. Groups:​ ( TCL_Defend )
+
+Defend A.I. Groups follow exactly the same rules as Hold A.I. Groups with one exception ! Defend A.I. Groupsare ALLOWED to leave their position after detecting enemy(s).
+
+## Custom A.I. Groups:​ ( TCL_Custom )
+
+Custom A.I. Groups are used to initialize some specific A.I. group(s) only. By default Custom A.I. Groups follow exactly the same rules as Combat A.I. Groups. If Custom A.I. Groups are used Hold, Defend and Location A.I. Groups will be initialized automatically.
+
+## Location A.I. Groups:
+
+Location A.I. Groups can be created by synchronizing A.I. groups with each other.You only have to synchronize 1 unit of a A.I. group with another unit of another A.I. group to create Location A.I.Groups.
+
+Location A.I. Groups follow the same rules as Combat A.I. Groups but they can only request and be requestedby A.I. groups which was synchronized with them
