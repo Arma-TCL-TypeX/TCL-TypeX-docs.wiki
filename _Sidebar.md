@@ -1,6 +1,9 @@
-[Home](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki)
-[Features](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Features)
-[FAQ](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/FAQ)
-Installing and configuring
-[Basic install and configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Installing-and-configuring)
-[Advanced configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Installing-and-configuring)
+**[Home](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki)**
+
+* [Features](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Features)
+* [FAQ](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/FAQ)
+
+**Installing and configuring**
+
+* [Basic install and configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Installing-and-configuring)
+* [Advanced configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Installing-and-configuring)
