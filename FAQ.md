@@ -12,6 +12,8 @@ In Eden :
 
 That's it !
 
+To use advanced initializion, see [Initializing group behavior](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Initializing-group-behavior)
+
 # How to exclude a group from TCL control ?
 
 * Create a trigger,
