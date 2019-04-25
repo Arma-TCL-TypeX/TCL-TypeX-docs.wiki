@@ -6,7 +6,7 @@ There are 2 ways of how you can install Tactical Combat Link.
 
 Copy the ​`@TCL`​ and ​`UserConfig​` folders into your ARMA 3 game root folder.
 
-Start ARMA 3 with: -filePatching -mod=@TCL
+Start ARMA 3 with `-filePatching -mod=@TCL`
 
 *Note*:​ If you don't use -filePatching you will not be able to use the settings provided in the `UserConfig > TCL folder`.
 
