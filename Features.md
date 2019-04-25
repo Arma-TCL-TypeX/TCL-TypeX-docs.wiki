@@ -48,3 +48,11 @@
 * Lighthouse Horn
 * Shell Whiz By F.X.﻿﻿
 * Bullet Whiz By F.X.
+
+# Spawning
+
+Tactical Combat Link fully supports and automatically initialize spawned A.I. unit(s) A.I. group(s) Vehicles and playable /switchable unit(s).
+
+# Multiplayer
+
+Tactical Combat Link has been successfully tested in multiplayer environment on local hosted and dedicated serverhosted sessions using the default B.I.S. Revive system.
