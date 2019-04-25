@@ -4,7 +4,7 @@ Tactical Combat Link TypeX is an [Arma 3](http://www.arma3.com) add-on written a
 
 # What while I find here ?
 
-At the moment, this Github repository is destined for *user documentation*. You will find informations about TCL features, configuration, and so on. For *discussion and script downloading*, please go to [the original thread](https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/) on bohemia forums
+At the moment, this Github repository is destined for *user documentation*. You will find informations about TCL features, configuration, and so on. For *discussion and script downloading*, please go to [the original thread](https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/) on bohemia forums. Before posting question on the forum, please read the FAQ.
 
 # Description
 
