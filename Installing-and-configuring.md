@@ -1,5 +1,8 @@
 There are 2 ways of how you can install Tactical Combat Link.
+
 # 1.) AddOn: ( Based )
+
+## Installing
 
 Copy the ​@TCL​ and ​UserConfig​ folder into your ARMA 3 game root folder.
 
@@ -9,7 +12,12 @@ Start ARMA 3 with: -filePatching -mod=@TCL
 
 Multiplayer:Tactical Combat Link can be installed on the local hosted / dedicated server only. In this case clients which join the host / dedicated server and do not have Tactical Combat Link installed won't be able touse the Explosion F.X. and Sound F.X. features.
 
+## Basic configuration
+To be done
+
 # 2.) Script: ( Based )
+
+## Installing
 
 UnPbo the ​TCL_System.pbo​ in “​@TCL\AddOns\​” and copy the unPboed “​TCL_System​” folder into your mission rootfolder.
 
@@ -19,3 +27,6 @@ Create a ​`init.sqf`​ in your mission root folder and write ( copy > paste )
 TCL_Path = "TCL_System\";
 call compile preprocessFileLineNumbers (TCL_Path+"TCL_Preprocess.sqf");
 ```
+
+## Basic configuration
+To be done
