@@ -20,43 +20,43 @@ TCL_Initialize = True;
 
 # Settings
 
-* Array index 0 - T.C.L. System Debug
+## Array index 0 - T.C.L. System Debug
 
 Activate/desactivate the whole debug system.
 
 Default: `False`
 
-* Array index 1 - T.C.L. Map Marker Debug: ( System )
+## Array index 1 - T.C.L. Map Marker Debug: ( System )
 
 This is a pretty basic marker debug showing the target / enemy spot marker and the A.I. group(s) movement marker(s) only.
 
 Default: `False`
 
-* Array index 2 - T.C.L. Map Marker Debug: ( Objects )
+## Array index 2 - T.C.L. Map Marker Debug: ( Objects )
 
 This enables A.I. unit(s) / A.I. group(s) map markers debug depending on what was set right below by T.C.L. Map Marker Debug Type: ( Units / Groups ).
 
 Default: `False`
 
-* Array index 3 - T.C.L. Map Marker Debug Type: ( Units / Groups )
+## Array index 3 - T.C.L. Map Marker Debug Type: ( Units / Groups )
 
 `True` to enable Map Marker Debug for **A.I. unit(s)**, `False` to enable Map Marker Debug for **A.I. group(s)**.
 
 Default: `true` (AI units)
 
-* Array index 4 - T.C.L. Cursor Debug: ( System )
+## Array index 4 - T.C.L. Cursor Debug: ( System )
 
 If enabled this will show a hint with informations about the object ( unit ) you are aiming at e.g. unit(s) name, unit(s) behaviour, unit(s) combat mode, unit(s) distance to you, unit(s) knowledge about you and so on...
 
 Default: `False`
 
-* Array index 5 - T.C.L. Mission Debug: ( System )
+## Array index 5 - T.C.L. Mission Debug: ( System )
 
 This debug will show a hint where you can see how many A.I. group(s) and A.I. unit(s) are aware of you.
 
 Default: `False`
 
-* Array index 6 - T.C.L. Development Debug: ( System )
+## Array index 6 - T.C.L. Development Debug: ( System )
 
 This debug includes in - game A.I. Take Cover marker(s) and Bullet Whiz By indicators. ( Visual Markers ).
 
