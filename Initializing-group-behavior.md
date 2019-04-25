@@ -1,6 +1,6 @@
 # Initializing group behavior
 
-## 4 ways to initialize a special behavior for an A.I. group
+## How to initialize a special behavior for an A.I. group
 
 ### A.I. Group Composition Init Line
 
