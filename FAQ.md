@@ -8,7 +8,7 @@ See [Installing and configuring](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wik
 # How do I use T.C.L. TypeX ?
 In Eden :
 1. Create a player or a group of playable units.
-2. Create an enemy or a group unit
+2. Create an enemy or a group of units
 
 That's it !
 
