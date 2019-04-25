@@ -68,24 +68,24 @@ Location A.I. Groups can be created by synchronizing A.I. groups with each other
 
 Location A.I. Groups follow the same rules as Combat A.I. Groups but they can only request and be requestedby A.I. groups which was synchronized with them.
 
-## A.I. Group Types: ( Special )
+# Special A.I. Group Types
 
 The special A.I. group types of Tactical Combat Link allows you to set up specific A.I. Group Types which disable specificA.I. group(s) behaviours.
 
 Those Special A.I. Group Types has been introduced to reduce and stop Tactical Combat Link from breaking missionsby moving or requesting reinforcement(s) A.I. group(s) which are supposed to not use any of those features.
 
-### I.D.L.E. A.I. Groups:​ ( TCL_IDLE )
+## I.D.L.E. A.I. Groups:​ ( TCL_IDLE )
 
 I.D.L.E. A.I. Groups are used to exclude specific A.I. group(s) from A.I. vs A.I. combat.
 
-### Freeze A.I. Groups:​ ( TCL_Freeze )
+## Freeze A.I. Groups:​ ( TCL_Freeze )
 
 Freeze A.I. Groups will use all Tactical Combat Link combat behaviours but will not move to any position. Also Freeze A.I. Groups will not advance after detecting gunfire or explosions. They are totally excluded from all Tactical Combat Link movement systems.
 
-### Default A.I. Groups:​ ( TCL_Default )
+## Default A.I. Groups:​ ( TCL_Default )
 
 Default A.I. Groups are not able to request reinforcement(s) and can not be requested as reinforcement(s).They are totally excluded from the Tactical Combat Link reinforcement requests system.
 
-### Enhanced A.I. Groups:​ ( TCL_Enhanced )
+## Enhanced A.I. Groups:​ ( TCL_Enhanced )
 
 Enhanced A.I. Groups will be excluded from all Tactical Combat Link reinforcement request and movement systems but will use all A.I. combat behaviour features e.g. “Take Cover” “Suppressed Fire” and “StaticWeapon”.
