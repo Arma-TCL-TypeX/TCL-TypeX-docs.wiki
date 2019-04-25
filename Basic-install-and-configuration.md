@@ -40,7 +40,3 @@ TCL_Debug = [True, True, True, True, False, True, False];
 TCL_Initialize = True;
 ```
 See *[Advanced configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Installing-and-configuring#advanced-configuration)* for more information.
-
-# Advanced configuration
-to be done
-
