@@ -1,36 +1,38 @@
-# Very basic usage
+# Initializing group behavior
 
-See [FAQ](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/FAQ#how-do-i-use-tcl-typex-) for the most straightforward usage.
+## 4 ways to initialize a special behavior for an A.I. group
 
-# Initializing per group behavior
-
-There are 4 ways to initialize a special behavior for an A.I. group
-
-## A.I. Group Composition Init Line
+### A.I. Group Composition Init Line
 
 In the A.I. group(s) composition init line write `​this setVariable ["TCL_Hold", True];​` (for example) to initialize the A.I. group as Hold A.I. Group.
 
 Note:​ This way also can be used to initialize spawning A.I. unit(s) and A.I. group(s) with any group types.
 
-## A.I. Unit Init Line
+### A.I. Unit Init Line
 Choose any A.I. unit of a A.I. group and write `​group this setVariable ["TCL_Hold", True];` (for example) in the init line of the A.I. unit to initialize the A.I. group of the A.I. unit as Hold A.I. Group.
 
 Note:​ This way also can be used to initialize spawning A.I. unit(s) and A.I. group(s) with any group types.
 
-## Trigger Text Line
+### Trigger Synchronzation
 * Create a trigger in Eden Editor.
 * In the *text line* of the created trigger write `TCL_Hold​` (for example).
 * Synchronize any A.I. unit of a A.I. group with the trigger to initialize the A.I. group of the synchronized A.I. unit as Hold A.I. Group.
 
 Note: You can create as much triggers as you like or synchronize multiple A.I. unit(s) of different A.I. group(s) with the same trigger.
 
-## Trigger Area Size
+### Trigger Area Size
 * Create a trigger in Eden Editor.
 * In the *text line* of the created trigger write `TCL_Hold​` (for example).
 * Set the trigger area size to what area you like to cover.
 * Place the trigger over the given A.I. group(s) to initialize A.I. group(s) within the trigger area as Hold A.I.Group(s).
 
+## A.I. Group Type Priorities
 
+To prevent A.I. group(s) from accidentally initializing in multiple A.I. Group Types, the A.I. group(s) initialize use a priority system.
+
+* Priority 1:​ setVariable in composition init attribute or unit init attribute
+* Priority 2:​ Synchronized Triggers
+* Priority 3:​ Trigger Area
 
 # T.C.L TypeX A.I. group types
 
