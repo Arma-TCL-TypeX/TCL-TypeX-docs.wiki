@@ -15,7 +15,7 @@ Start ARMA 3 with: -filePatching -mod=@TCL
 Tactical Combat Link can be installed on the local hosted / dedicated server only. In this case clients which join the host / dedicated server and do not have Tactical Combat Link installed won't be able to use the Explosion F.X. and Sound F.X. features.
 
 ## Basic configuration
-Default parameters are configured to offer a well balanced experience for players. To tune TCL, you'll have to change parameters contained in files in `UserConfig\TCL`directory. See [*Advanced configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Installing-and-configuring#advanced-configuration)* for more information.
+Default parameters are configured to offer a well balanced experience for players. To tune TCL, you'll have to change parameters contained in files in `UserConfig\TCL`directory. See *[Advanced configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Installing-and-configuring#advanced-configuration)* for more information.
 
 # 2.) Script: ( Based )
 
@@ -39,7 +39,7 @@ For example, in your `init.sqf` :
 TCL_Debug = [True, True, True, True, False, True, False];
 TCL_Initialize = True;
 ```
-See [*Advanced configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Installing-and-configuring#advanced-configuration)* for more information.
+See *[Advanced configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Installing-and-configuring#advanced-configuration)* for more information.
 
 # Advanced configuration
 to be done
