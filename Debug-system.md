@@ -22,7 +22,7 @@ TCL_Initialize = True;
 
 ## Array index 0 - T.C.L. System Debug
 
-Activate (`False`) / desactivate (`False`) the whole debug system.
+Activate (`True`) / desactivate (`False`) the whole debug system.
 
 Default: `False`
 
