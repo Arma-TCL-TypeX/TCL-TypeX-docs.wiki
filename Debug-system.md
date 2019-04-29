@@ -61,6 +61,8 @@ No marker for leader not controlled/managed by T.C.L. system
 
 Default: `true` (AI units)
 
+![](https://zupimages.net/up/19/18/d50s.png)
+
 ## Array index 4 - T.C.L. Cursor Debug: ( System )
 
 If enabled this will show a hint with informations about the object ( unit ) you are aiming at e.g. unit(s) name, unit(s) behaviour, unit(s) combat mode, unit(s) distance to you, unit(s) knowledge about you and so on...
