@@ -14,7 +14,7 @@ That's it !
 
 To use advanced initializion, see [T.C.L. group types](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/TCL-group-types)
 
-# How to exclude a group from TCL control ?
+# How to exclude a group from T.C.L. control ?
 
 * Create a trigger,
 * In its text field, insert `TCL_Disabled`,
