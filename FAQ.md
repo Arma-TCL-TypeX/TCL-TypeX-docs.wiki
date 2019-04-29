@@ -1,11 +1,16 @@
-# Where do I download this fantastic script ?
+# Installation and configuration
+
+## Where do I download this fantastic script ?
 
 Download from the link on the original thread : https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/?tab=comments#comment-3337513
 
-# How do I install T.C.L. TypeX ?
+## How do I install T.C.L. TypeX ?
 See [Installing and configuring](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Installing-and-configuring) section.
 
-# How do I use T.C.L. TypeX ?
+# Usage
+
+## How do I use T.C.L. TypeX ?
+
 In Eden :
 1. Create a player or a group of playable units.
 2. Create an enemy unit or a group of enemy units.
@@ -14,7 +19,7 @@ That's it !
 
 To use advanced initializion, see [T.C.L. group types](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/TCL-group-types)
 
-# How to exclude a group from T.C.L. control ?
+## How to exclude a group from T.C.L. control ?
 
 * Create a trigger,
 * In its text field, insert `TCL_Disabled`,
@@ -31,7 +36,9 @@ But to go further, see those posts :
 * https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/?do=findComment&comment=3338408
 * https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/?do=findComment&comment=3338418
 
-# My units don't use empty static weapons. Why ?
+# Problems
+
+## My units don't use empty static weapons. Why ?
 
 A.I. group needs at least 3 alive unit(s) and need to be within 100 meters to the static weapon
 
