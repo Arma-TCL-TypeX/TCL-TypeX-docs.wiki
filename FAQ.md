@@ -20,7 +20,7 @@ To use advanced initializion, see [T.C.L. group types](https://github.com/Arma-T
 * In its text field, insert `TCL_Disabled`,
 * Synchronize any unit of the group you want to exclude with the trigger.
 
-# Could TCl be used with other AI mods like ASR or VCOM AI ?
+# Could TCL be used with other AI mods like ASR or VCOM AI ?
 
 snkman said : *"So far I did not try any combination with other none official AddOns / Mods to prevent any kind of conflict."*
 
