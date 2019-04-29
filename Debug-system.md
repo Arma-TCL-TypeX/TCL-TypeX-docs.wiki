@@ -62,13 +62,27 @@ Default: `False`
 
 This debug includes in - game A.I. Take Cover marker(s) and Bullet Whiz By indicators. ( Visual Markers ).
 
+### Take cover markers
+
+![arrow helpers](https://tof.cx/images/2019/04/29/115c3048caa8c1bcf60c314255b90519.th.png)
+
+Arrow helpers represent positions during group or unit tactical movement. Their colors indicate different status :
+
+* Pink : A.I. group(s) current move position.
+* Blue : A.I. unit(s) cover object.
+* Green : A.I. unit(s) at / reached cover position / object.
+* Red : If A.I. unit(s) cover position is within 100 meters to their current movement position then they have a 50% chance to stay in cover for much longer time. In this case the marker will turn red.
+
+### Bullet Whiz indicators
+
+Lines are drawn between a unit and an opposing unit. Their color indicates :
+
+* Red : A.I. unit(s) have line of sight to their enemy.
+* White : A.I. unit(s) doesn't have line of sight to their enemy, but have a certain knowledge of enemy unit position
+
 Default: `False`
 
 # Using the debug system
-
-## Visual indicators
-
-### Map View
 
 * Green flashing areas
 
@@ -81,27 +95,3 @@ Enemy identified at the position of the center of the circle. Additionnal inform
 * Red flashing ellipse
 
 Hostile spotted at the center of the flashing red ellipse
-
-* Units and groups markers
-
-TODO
-
-### World view
-
-#### Tactical movement
-
-![arrow helpers](https://tof.cx/images/2019/04/29/115c3048caa8c1bcf60c314255b90519.th.png)
-
-Arrow helpers represent positions during group or unit tactical movement. Their colors indicate different status :
-
-* Pink : A.I. group(s) current move position.
-* Blue : A.I. unit(s) cover object.
-* Green : A.I. unit(s) at / reached cover position / object.
-* Red : If A.I. unit(s) cover position is within 100 meters to their current movement position then they have a 50% chance to stay in cover for much longer time. In this case the marker will turn red.
-
-#### Line of sight
-
-Lines are drawn between a unit and an opposing unit. Their color indicates :
-
-* Red : A.I. unit(s) have line of sight to their enemy.
-* White : A.I. unit(s) doesn't have line of sight to their enemy, but have a certain knowledge of enemy unit position. ﻿
