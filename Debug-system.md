@@ -34,6 +34,10 @@ This is a pretty basic marker debug showing the target / enemy spot marker and t
 
 Default: `False`
 
+* Green flashing areas : areas covered by a TCL_Hold trigger
+* Red circles : enemy identified at the position of the center of the circle. Additionnal informations about the target are displayed on the right of the circle
+* Red flashing ellipse : hostile spotted at the center of the flashing red ellipse
+
 ## Array index 2 - T.C.L. Map Marker Debug: ( Objects )
 
 This enables A.I. unit(s) / A.I. group(s) map markers debug depending on what was set right below by T.C.L. Map Marker Debug Type: ( Units / Groups ).
@@ -83,15 +87,3 @@ Lines are drawn between a unit and an opposing unit. Their color indicates :
 Default: `False`
 
 # Using the debug system
-
-* Green flashing areas
-
-Areas covered by a TCL_Hold trigger
-
-* Red circles
-
-Enemy identified at the position of the center of the circle. Additionnal informations about the target are displayed on the right of the circle
-
-* Red flashing ellipse
-
-Hostile spotted at the center of the flashing red ellipse
