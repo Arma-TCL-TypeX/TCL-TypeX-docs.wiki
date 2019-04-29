@@ -33,7 +33,7 @@ But to go further, see those posts :
 
 # My units don't use static arms. Why ?
 
-A.I. group needs at least 3 alive unit(s) and need to be within 100 meters to the static weapon (source : https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/?do=findComment&comment=3340242)
+A.I. group needs at least 3 alive unit(s) and need to be within 100 meters to the static weapon
 
-https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/?do=findComment&comment=3340242
+(source : https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/?do=findComment&comment=3340242)
 
