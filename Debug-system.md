@@ -1,4 +1,4 @@
-*T.C.L. provide a powerfull debug system. Using debug system is probably the best way to learn how T.C.L. works and to better use its power. Just activate the debug system in your T.C.L. enhanced mision, eventually tune it (see below [configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Debug-system#configuration)), then just sit down and look.*
+*T.C.L. provides a powerfull debug system. Using debug system is probably the best way to learn how T.C.L. works and to better use its power. Just activate the debug system in your T.C.L. enhanced mision, eventually tune it (see below [configuration](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/Debug-system#configuration)), then just sit down and look.*
 
 # Configuration
 
