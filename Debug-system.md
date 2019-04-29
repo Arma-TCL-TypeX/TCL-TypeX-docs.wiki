@@ -30,7 +30,7 @@ Default: `False`
 
 ## Array index 1 - T.C.L. Map Marker Debug: ( System )
 
-This is a "pretty basic" marker debug (dixit snkman) showing the target / enemy spot marker and the A.I. group(s) movement marker(s) only.
+This is a "pretty basic" (dixit snkman) marker debug  showing the target / enemy spot marker and the A.I. group(s) movement marker(s) only.
 
 Default: `False`
 
@@ -47,6 +47,8 @@ Default: `False`
 This enables A.I. unit(s) / A.I. group(s) map markers debug depending on what was set right below by T.C.L. Map Marker Debug Type: ( Units / Groups ).
 
 Default: `False`
+
+![](http://zupimages.net/viewer.php?id=19/18/dzjj.png)
 
 ## Array index 3 - T.C.L. Map Marker Debug Type: ( Units / Groups )
 
