@@ -17,7 +17,7 @@ In Eden :
 
 That's it !
 
-To use advanced initializion, see [T.C.L. group types](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/TCL-group-types)
+To use advanced initialization, see [T.C.L. group types](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/TCL-group-types)
 
 ## Against which groups will T.C.L. will be used ?
 
