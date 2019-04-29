@@ -30,7 +30,7 @@ Default: `False`
 
 ## Array index 1 - T.C.L. Map Marker Debug: ( System )
 
-This is a pretty basic marker debug showing the target / enemy spot marker and the A.I. group(s) movement marker(s) only.
+This is a "pretty basic" marker debug (dixit snkman) showing the target / enemy spot marker and the A.I. group(s) movement marker(s) only.
 
 Default: `False`
 
