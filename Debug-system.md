@@ -94,9 +94,14 @@ TODO
 
 Arrow helpers represent positions during group or unit tactical movement. Their colors indicate different status :
 
-* Pink = A.I. group(s) current move position.
-* Blue = A.I. unit(s) cover object.
-* Green = A.I. unit(s) at / reached cover position / object.
-* Red = If A.I. unit(s) cover position is within 100 meters to their current movement position then they have a 50% chance to stay in cover for much longer time. In this case the marker will turn red.
+* Pink : A.I. group(s) current move position.
+* Blue : A.I. unit(s) cover object.
+* Green : A.I. unit(s) at / reached cover position / object.
+* Red : If A.I. unit(s) cover position is within 100 meters to their current movement position then they have a 50% chance to stay in cover for much longer time. In this case the marker will turn red.
 
-TODO
+#### Line of sight
+
+Lines are drawn between a unit and an opposing unit. Their color indicates :
+
+* Red : A.I. unit(s) have line of sight to their enemy.
+* White : A.I. unit(s) doesn't have line of sight to their enemy, but have a certain knowledge of enemy unit position. ﻿
