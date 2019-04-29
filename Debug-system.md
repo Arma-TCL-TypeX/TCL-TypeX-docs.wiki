@@ -34,8 +34,13 @@ This is a pretty basic marker debug showing the target / enemy spot marker and t
 
 Default: `False`
 
+![](https://zupimages.net/up/19/18/0sti.gif)
+
 * Red circles : enemy identified at the position of the center of the circle. Additionnal informations about the target are displayed on the right of the circle
+* white dots : unknown
 * Red flashing ellipse : hostile spotted at the center of the flashing red ellipse
+* Yellow flashing ellipse : unknown
+* Green flashing square : area covered with a TCL_Hold trigger
 
 ## Array index 2 - T.C.L. Map Marker Debug: ( Objects )
 
