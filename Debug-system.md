@@ -1,3 +1,5 @@
+*T.C.L. provide a powerfull debug system. Using debug system is probably the best way to learn how T.C.L. works and to better use its power.*
+
 # Configuration
 
 ## AddOn version
