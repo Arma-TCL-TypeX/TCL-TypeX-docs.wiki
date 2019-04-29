@@ -48,6 +48,11 @@ This enables A.I. unit(s) / A.I. group(s) map markers debug depending on what wa
 
 Default: `False`
 
+When Array index  is false, only group leaders are shown on the map, as seen in the image just below :
+* Red triangle for T.C.L. controlled group leader
+* Blue triangle for player/playable/swichable leader
+No marker for leader not controlled/managed by T.C.L. system
+
 ![](https://zupimages.net/up/19/18/dzjj.png)
 
 ## Array index 3 - T.C.L. Map Marker Debug Type: ( Units / Groups )
