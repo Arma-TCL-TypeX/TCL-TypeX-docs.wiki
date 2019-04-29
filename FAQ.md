@@ -19,3 +19,15 @@ To use advanced initializion, see [T.C.L. group types](https://github.com/Arma-T
 * Create a trigger,
 * In its text field, insert `TCL_Disabled`,
 * Synchronize any unit of the group you want to exclude with the trigger.
+
+# Could TCl be used with other AI mods like ASR or VCOM AI ?
+
+snkman said : *"So far I did not try any combination with other none official AddOns / Mods to prevent any kind of conflict."*
+
+But to go further, see those posts :
+
+* https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/?do=findComment&comment=3338619
+* https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/?page=2&tab=comments#comment-3337878
+* https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/?do=findComment&comment=3338408
+* https://forums.bohemia.net/forums/topic/221659-tactical-combat-link-typex/?do=findComment&comment=3338418
+
