@@ -2,7 +2,7 @@
 
 ## How to initialize a special behavior for an A.I. group
 
-Some A.I. behaviors are customizable. Possible values are `TCL_Hold`, `TCL_Defend`, `TCL_Custom`, `TCL_Hold`, `TCL_Disabled`, `TCL_Idle`, `TCL_Hold`, `TCL_Freeze`, `TCL_Default` and `TCL_Enhanced`. See below for an explanation.
+Some A.I. behaviors are customizable. Possible values are `TCL_Hold`, `TCL_Defend`, `TCL_Custom`, `TCL_Disabled`, `TCL_Idle`, `TCL_Freeze`, `TCL_Default` and `TCL_Enhanced`. See below for an explanation.
 
 ### A.I. Group Composition Init Line
 
