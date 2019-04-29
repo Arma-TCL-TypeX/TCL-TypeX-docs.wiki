@@ -48,7 +48,7 @@ This enables A.I. unit(s) / A.I. group(s) map markers debug depending on what wa
 
 Default: `False`
 
-![](http://zupimages.net/viewer.php?id=19/18/dzjj.png)
+![](https://zupimages.net/up/19/18/dzjj.png)
 
 ## Array index 3 - T.C.L. Map Marker Debug Type: ( Units / Groups )
 
