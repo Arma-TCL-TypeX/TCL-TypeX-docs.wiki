@@ -88,6 +88,9 @@ TODO
 
 ### World view
 
-* Hints and other informations
+* Purple = A.I. group(s) current move position.
+* Blue = A.I. unit(s) cover object.
+* Green = A.I. unit(s) at / reached cover position / object.
+* Red = If A.I. unit(s) cover position is within 100 meters to their current movement position than they have a 50% chance to stay in cover for much longer time in this case the marker will turn red! 
 
 TODO
