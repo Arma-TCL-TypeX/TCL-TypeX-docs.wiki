@@ -21,7 +21,16 @@ To use advanced initializion, see [T.C.L. group types](https://github.com/Arma-T
 
 ## Will T.C.L. A.I. controlled groups fight against other A.I. or players ?
 
-T.C.L. A.I. will fight against player units and playable (or switchable in Single Player game mode) units. 
+* T.C.L. A.I. will fight against player units and playable (or switchable in Single Player game mode) units. In this case, T.C.L. will use all features.
+* T.C.L. A.I. will fight against other T.C.L. A.I. controlled groups using T.C.L. most features. This can be disabled in the `TCL_System.sqf` settings. 
+```sqf
+// T.C.L. Combat System: ( Initialize )
+    // ﻿------------------------------------------------------------
+    // Choose ( False ) to initialize the A.I. combat system for player(s) and playableUnit(s) only.
+    // True / False, default is True
+      // TCL_System set [2, Tru﻿e];
+```
+On A.I. vs A.I. T.C.L. system, "A.I. react to weapon fire" and "A.I. react to suppressive fire" features are not used, for performance reasons. 
 
 ## How to exclude a group from T.C.L. control ?
 
