@@ -19,6 +19,10 @@ That's it !
 
 To use advanced initializion, see [T.C.L. group types](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/TCL-group-types)
 
+## Will T.C.L. A.I. controlled groups fight against other A.I. or players ?
+
+T.C.L. A.I. will fight against player units and playable (or switchable in Single Player game mode) units. 
+
 ## How to exclude a group from T.C.L. control ?
 
 * Create a trigger,
