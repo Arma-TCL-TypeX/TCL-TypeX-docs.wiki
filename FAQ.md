@@ -38,7 +38,7 @@ On A.I. vs A.I. T.C.L. system, "A.I. react to weapon fire" and "A.I. react to su
 * In its text field, insert `TCL_Disabled`,
 * Synchronize any unit of the group you want to exclude with the trigger.
 
-# Could T.C.L. be used with other AI mods like ASR or VCOM AI ?
+## Could T.C.L. be used with other AI mods like ASR or VCOM AI ?
 
 snkman said : *"So far I did not try any combination with other none official AddOns / Mods to prevent any kind of conflict."*
 
