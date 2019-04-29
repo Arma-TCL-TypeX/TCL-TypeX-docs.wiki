@@ -69,6 +69,8 @@ If enabled this will show a hint with informations about the object ( unit ) you
 
 Default: `False`
 
+![](https://zupimages.net/up/19/18/gtn2.png)
+
 ## Array index 5 - T.C.L. Mission Debug: ( System )
 
 This debug will show a hint where you can see how many A.I. group(s) and A.I. unit(s) are aware of you.
