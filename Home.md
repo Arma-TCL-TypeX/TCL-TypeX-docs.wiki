@@ -20,7 +20,7 @@ Tactical Combat Link works as close as possible with the ARMA 3 engines natively
 
 The main system and almost every feature of Tactical Combat Link use highly randomized values to create unique and varied combat situations.
 
-Tactical Combat Link was designed to be as realistic as possible!
+Tactical Combat Link was designed to be as realistic as possible !
 
 A.I. is able to react to each enemy player(s) ( playable / switchable ) individual which means it is possible to have Player(s) vs A.I. combat in almost every kind and situation.
 
