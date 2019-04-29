@@ -80,9 +80,9 @@ Arrow helpers represent positions during group or unit tactical movement. Their 
 
 Lines are drawn between a unit and an opposing unit. Their color indicates :
 
+![](https://zupimages.net/up/19/18/conm.gif)
+
 * Red : A.I. unit(s) have line of sight to their enemy.
 * White : A.I. unit(s) doesn't have line of sight to their enemy, but have a certain knowledge of enemy unit position
 
 Default: `False`
-
-# Using the debug system
