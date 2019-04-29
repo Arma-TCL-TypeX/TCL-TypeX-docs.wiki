@@ -19,7 +19,7 @@ That's it !
 
 To use advanced initializion, see [T.C.L. group types](https://github.com/Arma-TCL-TypeX/TCL-TypeX/wiki/TCL-group-types)
 
-## Will T.C.L. A.I. controlled groups fight against other A.I. or players ?
+## Against which groups will T.C.L. will be used ?
 
 * T.C.L. A.I. will fight against player units and playable (or switchable in Single Player game mode) units. In this case, T.C.L. will use all features.
 * T.C.L. A.I. will fight against other T.C.L. A.I. controlled groups using T.C.L. most features. This can be disabled in the `TCL_System.sqf` settings. 
